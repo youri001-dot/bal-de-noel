@@ -1,0 +1,24 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:rgb(var(--cream));color:rgb(var(--bg));font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.input{width:100%;border-radius:1rem;background:rgba(0,0,0,.22);border:1px solid rgb(var(--cream) / .25);padding:.9rem 1rem;color:rgb(var(--cream));font-size:16px;transition:border-color .2s,box-shadow .2s}
+.input:focus{outline:none;border-color:rgb(var(--gold));box-shadow:0 0 0 3px rgb(var(--gold) / .25)}
+.input[aria-invalid=true]{border-color:#e06b5c}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:0 1.6rem;border-radius:999px;font-weight:600;transition:transform .2s,opacity .2s;cursor:pointer}
+.btn:hover:not(:disabled){transform:translateY(-2px)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn-primary{background:rgb(var(--accent));color:#fff8ec}
+.btn-ghost{border:1px solid rgb(var(--cream) / .4);color:rgb(var(--cream))}
+/* carte formulaire claire : on inverse les variables */
+.paper{--cream:30 63 55;--card:250 238 220;--gold:154 69 49}
+.paper .input{background:#fffaf0}
+.paper .btn-primary{color:#fff8ec}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid rgb(var(--gold));outline-offset:3px}
+/* lisibilité de la carte claire : couleurs explicites (le texte héritait du crème de la section) */
+.paper{color:#1e3f37}
+.paper h3,.paper h4,.paper label,.paper p,.paper li{color:#1e3f37}
+.paper .input{color:#14302a;-webkit-text-fill-color:#14302a;background:#fffaf0;border-color:rgb(30 63 55 / .4)}
+.paper .input::placeholder{color:rgb(30 63 55 / .5)}
+.paper .btn-primary{color:#fff8ec}
+.paper .text-gold{color:#9a4531}
+.paper [role=alert]{color:#b3261e}
